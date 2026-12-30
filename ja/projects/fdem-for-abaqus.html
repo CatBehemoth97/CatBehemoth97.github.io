@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2次元・3次元メッシュの分離と厚さゼロの結合力要素の挿入を行う Abaqus/CAE プラグイン。">
+  <link rel="icon" href="../../media/strata.svg" type="image/svg+xml">
+  <script src="../../viewer.js" defer></script>
+  <title>FDEM for Abaqus · ウラジスラフ・ペトルーシン</title>
+  <link rel="stylesheet" href="../../style.css">
+  
+  <link rel="alternate" hreflang="ru" href="../../projects/fdem-for-abaqus.html">
+  <link rel="alternate" hreflang="en" href="../../en/projects/fdem-for-abaqus.html">
+  <link rel="alternate" hreflang="de" href="../../de/projects/fdem-for-abaqus.html">
+  <link rel="alternate" hreflang="fr" href="../../fr/projects/fdem-for-abaqus.html">
+  <link rel="alternate" hreflang="zh-Hans" href="../../zh/projects/fdem-for-abaqus.html">
+  <link rel="alternate" hreflang="ja" href="./fdem-for-abaqus.html">
+</head>
+<body id="top" class="page-projects">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" aria-label="ウラジスラフ・ペトルーシン" href="../index.html"><img class="brand-mark" src="../../media/strata.svg" alt=""><span>ウラジスラフ・ペトルーシン</span></a>
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="../index.html"><span class="wide">ホーム</span><span class="short">ホーム</span></a>
+          <a href="../academic.html"><span class="wide">研究プロフィール</span><span class="short">研究</span></a>
+          <a href="../experience.html" aria-current="location"><span class="wide">職務経歴</span><span class="short">経歴</span></a>
+          <a href="../credentials.html"><span class="wide">学位・資格</span><span class="short">資格</span></a>
+      </nav>
+      <nav class="language-nav" aria-label="表示言語">
+        <a href="../../projects/fdem-for-abaqus.html" lang="ru" hreflang="ru" title="Русский" aria-label="Русский">RU</a>
+          <a href="../../en/projects/fdem-for-abaqus.html" lang="en" hreflang="en" title="English" aria-label="English">EN</a>
+          <a href="../../de/projects/fdem-for-abaqus.html" lang="de" hreflang="de" title="Deutsch" aria-label="Deutsch">DE</a>
+          <a href="../../fr/projects/fdem-for-abaqus.html" lang="fr" hreflang="fr" title="Français" aria-label="Français">FR</a>
+          <a href="../../zh/projects/fdem-for-abaqus.html" lang="zh-Hans" hreflang="zh-Hans" title="简体中文" aria-label="简体中文">中文</a>
+          <a href="./fdem-for-abaqus.html" lang="ja" hreflang="ja" aria-current="true" title="日本語" aria-label="日本語">日本語</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1"><header class="page-intro project-intro">
+    <a class="back-link text-link" href="../experience.html"><span aria-hidden="true">←</span> 職務経歴に戻る</a>
+    <h1>FDEM for Abaqus</h1><p class="lead">2次元・3次元メッシュの分離と厚さゼロの結合力要素の挿入を行う Abaqus/CAE プラグイン。</p>
+  </header>
+  <div class="detail-grid project-detail">
+    <div class="project-sections"><section class="project-section"><h2>目的</h2><p>結合の破断とその後の破片同士の接触を解析するための有限要素メッシュを作成する。既存の辺または面に沿って分離するため、元の要素形状は変化しない。</p></section><section class="project-section"><h2>界面の選択</h2><p>パート全体、要素セットで指定した領域、または節点セットで指定した界面を処理できる。交差する界面は個別に処理し、異なる界面の節点間に意図しない結合が生じるのを防ぐ。</p></section><section class="project-section"><h2>処理結果</h2><p>指定した界面で節点を複製して要素の接続情報を更新し、新しいパートとして Abaqus/CAE に取り込む。結合力要素を挿入する場合は、取り込み前に対となる節点の座標の一致を確認する。後から接触を定義するためにメッシュの分離のみを行うこともできる。</p></section></div>
+    <aside class="side-card readable"><h2>プロジェクト情報</h2>
+      <p>Abaqus/CAE · Python · FDEM</p><a class="text-link" href="https://github.com/CatBehemoth97/FDEM-for-Abaqus">GitHub リポジトリ <span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/CatBehemoth97/FDEM-for-Abaqus/blob/main/docs/user_manual.md">利用ガイド <span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="#figures">メッシュ分離の模式図 ↓</a>
+    </aside>
+  </div>
+  <section class="section-block gallery-section"><h2>メッシュ分離の模式図</h2><div class="project-gallery" id="figures"><figure class="project-figure"><a class="report-image" href="../../media/fdem-3d.svg" data-preview="../../media/fdem-3d.svg" data-label="C3D8 要素の層間に COH3D8 要素を挿入する模式図。右は厚さゼロの結合力要素を示すために各層を離して表示している。"><img src="../../media/fdem-3d.svg" alt="C3D8 要素の層間に COH3D8 要素を挿入する模式図。右は厚さゼロの結合力要素を示すために各層を離して表示している。"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6 M7 10h6m-3-3v6"/></svg></a>
+      <figcaption>C3D8 要素の層間に COH3D8 要素を挿入する模式図。右は厚さゼロの結合力要素を示すために各層を離して表示している。</figcaption></figure><figure class="project-figure"><a class="report-image" href="../../media/fdem-2d.svg" data-preview="../../media/fdem-2d.svg" data-label="交差する2本の線に沿ってメッシュを分離する模式図。中央の節点は同じ座標を持つ4つの独立した節点に置き換わる。隙間は説明のために設けたもの。"><img src="../../media/fdem-2d.svg" alt="交差する2本の線に沿ってメッシュを分離する模式図。中央の節点は同じ座標を持つ4つの独立した節点に置き換わる。隙間は説明のために設けたもの。"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6 M7 10h6m-3-3v6"/></svg></a>
+      <figcaption>交差する2本の線に沿ってメッシュを分離する模式図。中央の節点は同じ座標を持つ4つの独立した節点に置き換わる。隙間は説明のために設けたもの。</figcaption></figure></div></section>
+  <a class="next-project" href="./grain-gen.html"><small>次のプロジェクト</small><strong>GrainGen →</strong></a></main>
+  <dialog class="viewer" aria-labelledby="viewer-label">
+    <div class="viewer-controls"><span id="viewer-label"></span><a class="viewer-source" target="_blank" rel="noopener">PDF を開く ↗</a>
+      <button class="zoom" aria-label="拡大・縮小" aria-pressed="false"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6 M7 10h6m-3-3v6"/></svg></button>
+      <button class="close" aria-label="閉じる">×</button></div>
+    <div class="viewer-pane"><img alt=""></div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="shell footer-layout"><span>ウラジスラフ・ペトルーシン</span><div class="footer-links">
+      <a class="text-link" href="https://github.com/CatBehemoth97">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="text-link" href="mailto:vlad.petrushin.93@mail.ru">vlad.petrushin.93@mail.ru</a>
+      <a class="top-link" href="#top" aria-label="先頭へ戻る">↑</a>
+    </div></div>
+  </footer>
+</body>
+</html>
