@@ -363,3 +363,12 @@ body:has(.viewer[open]){overflow:hidden}
   html:is(:lang(de),:lang(fr)) .page-intro h1{font-size:clamp(29px,8.7vw,47px)}
   html:is(:lang(de),:lang(fr)) .home-intro h1{font-size:10vw}
 }
+.footer-layout:has(.analytics-settings){display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+.analytics-settings,.analytics-choice button{font:inherit;color:var(--blue);background:transparent;cursor:pointer;border:none;padding:0}
+.analytics-settings,.analytics-choice a{text-decoration:underline;text-underline-offset:3px}
+.analytics-choice{position:fixed;bottom:14px;right:14px;width:min(385px,100% - 28px);max-height:55vh;overflow:auto;z-index:90;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 36px #103b4e24;padding:18px;font:14px/1.45 var(--body)}
+.analytics-choice p{margin:0 0 5px}
+.analytics-choice a{color:var(--muted)}
+.analytics-choice div{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.analytics-choice button{flex:1;padding:9px;border:1px solid var(--blue);border-radius:4px;font-weight:600}
+.analytics-choice button:hover,.analytics-choice button:focus-visible{background:var(--blue);color:white}
